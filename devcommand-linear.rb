@@ -4,5 +4,5 @@ class DevcommandLinear < DevcommandBunFormula
   install_package "linear", has_config_files: true
   desc "Linear related helpers"
   # Version will automatically be set via github workflow action
-  version "2026.12.1-1796089865"
+  version "2026.12.6-1796520932"
 end

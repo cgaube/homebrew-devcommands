@@ -4,5 +4,5 @@ class DevcommandUtils < DevcommandBunFormula
   install_package "utils"
   desc "Misc utils"
   # Version will automatically be set via github workflow action
-  version "2026.11.15-1794766559"
+  version "2026.12.6-1796520932"
 end
