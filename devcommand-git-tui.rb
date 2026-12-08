@@ -4,5 +4,5 @@ class DevcommandGitTui < DevcommandBunFormula
   install_package "git-tui"
   desc "Terminal UI for branches and stacked GitHub pull requests"
   # Version will automatically be set via github workflow action
-  version "2026.12.6-1796520932"
+  version "2026.12.8-1796739338"
 end
